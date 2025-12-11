@@ -1,0 +1,13 @@
+2025-12-05 23:21:43	gdg	4355678	divadamayanti201@gmail.com	Bruschetta	50000	5	250000	
+2025-12-05 23:22:01	gdg	4355678	divadamayanti201@gmail.com	Bruschetta	50000	4	200000	gfgg
+2025-12-05 23:22:21	gdg	4355678	divadamayanti201@gmail.com	Bruschetta	50000	5	250000	gg
+2025-12-05 23:22:39	gdg	4355678	divadamayanti201@gmail.com	Bruschetta	50000	4	200000	
+2025-12-05 23:26:13	gdg	4355678	divadamayanti201@gmail.com	Bruschetta	50000	4	200000	h
+2025-12-05 23:26:33	gdg	4355678	divadamayanti201@gmail.com	Pizza	35000	5	175000	gfg
+2025-12-06 00:06:36	gdg	4355678	divadamayanti201@gmail.com	Tiramisu	50000	4	200000	gfg
+2025-12-06 01:01:17	indah	085333080041	indah@gmail.com	Pizza	35000	2	70000	pizza
+2025-12-06 01:06:47	indah	085333080041	indah@gmail.com	Bruschetta	50000	4	200000	
+2025-12-06 06:01:14	gdg	4355678	divadamayanti201@gmail.com	Tiramisu	50000	3	150000	
+2025-12-06 06:17:35	gdg	4355678	divadamayanti201@gmail.com	Pasta Creamy Mushroom	60000	1	60000	FSF
+2025-12-06 08:35:54	gdg	4355678	divadamayanti201@gmail.com	Pizza	35000	1	35000	
+2025-12-06 08:36:15	gdg	4355678	divadamayanti201@gmail.com	Panzanella	60000	3	180000	
